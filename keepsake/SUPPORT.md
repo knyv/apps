@@ -77,9 +77,15 @@ else.
 - Use the same Apple Account that made the purchase.
 
 **Keepsake uses a lot of storage**
-- The app keeps working copies of your import for a while and removes old ones by itself. On the
-  About screen, tap **Clear Cache & Temp Files**. Memories you have already saved to Photos or Files
-  are not removed, but you need to add your ZIP again to continue.
+- The app keeps a full copy of each ZIP file you choose. It does not delete this copy after the
+  import, and **Clear Cache & Temp Files** does not remove it. iOS may remove it later.
+- To be sure the ZIP copies are gone, delete Keepsake and install it again. First check that your
+  memories are saved in Photos or Files. Files in the app's own folder (**On My iPhone** or **On My
+  iPad** > **Keepsake**) are deleted with the app, so move them first. If you have bought unlimited
+  saves, tap **Restore Purchase** afterwards.
+- The app also keeps working copies of the memories in your import. It removes old ones by itself. To
+  clear them now, tap **Clear Cache & Temp Files** on the About screen. Memories you have already
+  saved to Photos or Files are not removed, but you need to add your ZIP again to continue.
 
 ## Common Questions
 
@@ -108,4 +114,4 @@ Tell us what you see on the screen and which iOS version you have. Please don't 
 
 ---
 
-*Last updated: December 26, 2026*
+*Last updated: December 27, 2026*
